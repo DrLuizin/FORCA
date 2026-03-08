@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jogo da Forca</h1>
+        
+        <div class="game-container">
+            <svg height="250" width="200" class="figure-container">
+                <!-- Estrutura da Forca -->
+                <line x1="20" y1="230" x2="180" y2="230" />
+                <line x1="100" y1="230" x2="100" y2="20" />
+                <line x1="100" y1="20" x2="170" y2="20" />
+                <line x1="170" y1="20" x2="170" y2="50" />
+
+                <!-- Partes do Boneco -->
+                <circle cx="170" cy="70" r="20" class="figure-part" id="head" />
+                <line x1="170" y1="90" x2="170" y2="150" class="figure-part" id="body" />
+                <line x1="170" y1="110" x2="140" y2="130" class="figure-part" id="left-arm" />
+                <line x1="170" y1="110" x2="200" y2="130" class="figure-part" id="right-arm" />
+                <line x1="170" y1="150" x2="140" y2="180" class="figure-part" id="left-leg" />
+                <line x1="170" y1="150" x2="200" y2="180" class="figure-part" id="right-leg" />
+            </svg>
+
+            <div class="word-container" id="wordContainer"></div>
+            
+            <div class="status-container">
+                <p id="message"></p>
+                <p>Letras Erradas: <span id="wrongLetters"></span></p>
+            </div>
+
+            <div class="keyboard" id="keyboard"></div>
+
+            <button id="resetBtn">Novo Jogo</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
